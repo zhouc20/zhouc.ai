@@ -15,19 +15,19 @@ main:
     code: https://github.com/Tencent-Hunyuan/Hyra-results/blob/main/AI4Science/hyinv
     image: ./assets/img/HyInv.png
 
+  - title: "From Surfaces to Volumes: Registered Geometry for Protein Representation Learning"
+    authors: Siyuan Chen, <strong>Cai Zhou</strong>, Jinrui Zhang, Zhaokang Liang, Taku Komura, Wojciech Matusik, Stephen Bates, Tommi Jaakkola, Wengong Jin, Peter Yichen Chen, Minghao Guo 
+    conference_short: ICLR 2027
+    conference: Fifteenth International Conference on Learning Representations <strong>(ICLR)</strong>, 2027.
+    pdf: https://arxiv.org/abs/2609.36277
+    image: ./assets/img/Protein-Tetsphere.png
+
   - title: "Protein Deimmunization with a Generative Diffusion Model"
     authors: Zijie Chen*, Chih-chieh Yu*, <strong>Cai Zhou</strong>, Xinyun Jiang, Long Nguyen, Cameron Myhrvold, Tommi Jaakkola, Kaiyi Jiang 
     conference_short: Preprint
     conference: Preprint.
     pdf: https://www.biorxiv.org/content/10.64898/2026.10.09.758136v1
     image: ./assets/img/MESSI.png
-    
-  - title: "From Surfaces to Volumes: Registered Geometry for Protein Representation Learning"
-    authors: Siyuan Chen, <strong>Cai Zhou</strong>, Jinrui Zhang, Zhaokang Liang, Taku Komura, Wojciech Matusik, Stephen Bates, Tommi Jaakkola, Wengong Jin, Peter Yichen Chen, Minghao Guo 
-    conference_short: Preprint
-    conference: Preprint.
-    pdf: https://arxiv.org/abs/2609.36277
-    image: ./assets/img/Protein-Tetsphere.png
 
   - title: "EgoForesight: Effectively Scaling Policy Learning with Noisy Egocentric Actions"
     authors: Chubin Zhang, Changyuan Wang, Yirui Wang, Ao Li, Shilin Ma, Yue Su, <strong>Cai Zhou</strong>, Xiuwei Xu, Tianle Zhang, Yansong Tang
